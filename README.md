@@ -1,6 +1,6 @@
 # `extract.nvim`
 
-This is a plugin to help refactoring code when using snippets/partials.
+This is a neovim plugin to help refactoring code when using snippets/partials.
 
 ![usage](./doc/usage.gif)
 
