@@ -46,7 +46,7 @@ templates = {
 
 ```lua
 {
-    'caplod/extract.vim', 
+    'caplod/extract.nvim', 
 }
 ```
 
